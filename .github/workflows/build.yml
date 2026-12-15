@@ -18,6 +18,6 @@ jobs:
   transform:
     permissions:
       contents: write
-    uses: hindutva/hindutva.github.io/.github/workflows/reusable-hugo-site.yml@master
+    uses: sanskrit-coders/sanskrit-documentation-theme-hugo/.github/workflows/reusable-hugo-site.yml@master
     with:
       check_changed_files: true
